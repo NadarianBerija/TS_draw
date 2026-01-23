@@ -156,3 +156,10 @@ function loadGallery() {
 }
 // Загружаем галерею при загрузке страницы
 loadGallery();
+// Export functions for testing
+window.clearCanvas = clearCanvas;
+window.draw = draw;
+window.saveDrawing = saveDrawing;
+window.deleteDrawing = deleteDrawing;
+window.deleteAllDrawings = deleteAllDrawings;
+window.loadGallery = loadGallery;
